@@ -20,3 +20,4 @@
 #### 2. 我自己的小项目（近期已不再维护）
 目前正在维护自己创建的 EasyJ开源社区（[Gitee](https://gitee.com/easyj-projects) | [Github](https://github.com/easyj-projects)），社区提供一些即插即用的功能、Maven插件，欢迎大家加入该社区，进行沟通交流。
 水果
+蔬菜
